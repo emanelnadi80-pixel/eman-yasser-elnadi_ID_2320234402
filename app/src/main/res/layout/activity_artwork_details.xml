@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5EE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Artwork Details"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#211B17"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="24dp" />
+
+        <ImageView
+            android:id="@+id/detailsImage"
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:src="@drawable/artwork1"
+            android:scaleType="fitCenter"
+            android:contentDescription="Artwork image" />
+
+        <TextView
+            android:id="@+id/detailsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deep Field Stellar Deaths"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#211B17"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/detailsArtist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Smacs Carin (2021)"
+            android:textSize="18sp"
+            android:textColor="#211B17"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/detailsDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Artwork description"
+            android:textSize="18sp"
+            android:textColor="#211B17"
+            android:background="#FCE9E1"
+            android:padding="16dp"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:backgroundTint="#A65D3B"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>
